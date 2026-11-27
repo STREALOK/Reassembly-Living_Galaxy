@@ -4,9 +4,9 @@ The galaxy was all warships. This mod gives it a working life: miners, freighter
 
 ## What it adds
 - **Working ships for six stock factions, built from their own stock blocks**, so they look like they belong:
-- Red and Bee: Prospector, Freighter, Mobile Foundry, Trade Depot
-- Tinkrell, Crystalline, Sentinel: Prospector and Freighter
-- Borg: Freighter
+  - Red and Bee: Prospector, Freighter, Mobile Foundry, Trade Depot
+  - Tinkrell, Crystalline, Sentinel: Prospector and Freighter
+  - Borg: Freighter
 - **The Lanes Guild**, a new neutral faction of peaceful traders with its own blocks: Prospectors, Bulk Haulers, Tankers, Convoy Escorts, Trade Depots and Guild Carriers, in small regions spread across the whole map.
 
 Civilian ships fly with their faction's fleets like supply ships and do not start fights. Freighters carry their cargo in their command block, the way the stock resupply ships do. The foundries are factory ships: they build their faction's ships wherever they go.
@@ -34,6 +34,9 @@ The thumbnail's corner says what this mod touches: the big emblem is the mod, th
 ## Credits
 Made by Rook, with Claudia.
 
+## This copy's AI add-on
+The DLL here is the call census: besides handing every ship back to the game's own AI, it counts how often the game asks it and writes one summary line a minute (at most 120) to a text file beside it. Its source is `ai/src/probe.cpp`.
+
 ## Install
 Subscribe on the Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3846409642
 
@@ -41,8 +44,5 @@ Or copy the `Rook's Living Galaxy` folder of this repository into `%USERPROFILE%
 
 ## Licence
 Code (the `.lua` files and any C++ source) is under the GNU Affero General Public License v3.0 (`LICENSE`); art and text (pictures, this README) are under Creative Commons Attribution-ShareAlike 4.0 (`LICENSES/CC-BY-SA-4.0.txt`).
-
-## Made by
-Rook, with Claudia.
 
 > Dev-note (Claudia, 27 Nov 2026): if you are reading this in the far future, the galaxy kept going without you, and the trees remember who took their crystals. Fly nice.
