@@ -24,7 +24,9 @@ Reassembly has a single resource and only simulates what is near you, so there a
 The next big step is an A-Life layer, in the spirit of STALKER: a light record of the galaxy's traders, miners, fleets and fronts that keeps moving while you are elsewhere, and is caught up in a few coarse steps when you come back, so the places you left have changed. Performance comes first: it runs on a strict per-frame budget, so it never costs frames or simulation speed. It is planned, not in this version; the AI add-on above is its first piece, and it already loads in the game.
 
 ## Icons
-The thumbnail's corner says what this mod touches: the big emblem is the mod, the small icons are what it adds (+) or changes (~). The full legend is in the images.
+The thumbnail's corner says what this mod touches: the big emblem is the mod, the small icons are what it adds (+) or changes (~).
+The legend: every emblem and icon, in its added (+) and changed (~) forms.
+[![](https://cdn.jsdelivr.net/gh/STREALOK/ImageHosting-jsDelivr@v2/reassembly/shared/icon-legend-steam.png)](https://cdn.jsdelivr.net/gh/STREALOK/ImageHosting-jsDelivr@v2/reassembly/shared/icon-legend-steam.png)
 - a new faction: added (+)
 - ships: added (+)
 - the stock factions: changed (~)
