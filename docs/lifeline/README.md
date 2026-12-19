@@ -24,7 +24,7 @@ Nine mobile designs and five fixed ones use the existing group 89 blocks. No new
 
 | Station | First experiment |
 |---|---|
-| Clockmarket | Circle the pinwheel and check the quiet sector between arms. |
+| Clockmarket | Cut one section of the square freight loop. Then cut the far side and watch which cargo stays connected. |
 | Ferry Gate | Compare flying beside the towers with shooting the narrow central crossing. |
 | Hot Cross | Use the hot orange radiator lines to find the inner joint at combat zoom. |
 | Saint Elmo | Pick a coloured spoke, fly out of sight, return and find it again in a crowd. |
@@ -52,8 +52,8 @@ node docs/lifeline/check.cjs
 node docs/lifeline/plates.cjs new-plates
 ```
 
-The checker reads these particular flat tables without evaluating Lua. It measures 491 placements, 521 connected block pairs and 58 outward lanes. It tests convex intersections with 0.004 tolerance, plain ports within 0.003 facing opposite ways, 50 external jets (3 × 100) and eight bays (10 × 100). The probe assumes local −X for exhaust and +X for launch. Actual engine vectors, built-in corner jets, turret arcs, power, AI and balance require a live run. Four deliberately broken inputs exercise faction, overlap, disconnection and bay clearance checks.
+The checker reads these particular flat tables without evaluating Lua. It measures 491 placements, 519 connected block pairs and 58 outward lanes. It tests convex intersections with 0.004 tolerance, plain ports within 0.003 facing opposite ways, 50 external jets (3 × 100) and eight bays (10 × 100). The probe assumes local −X for exhaust and +X for launch. Actual engine vectors, built-in corner jets, turret arcs, power, AI and balance require a live run. Four deliberately broken inputs exercise faction, overlap, disconnection and bay clearance checks.
 
-**biggest** counts the most *other* blocks cut off from command after removal of any single non-command part. The existing 74-part Guild Ark scores 34. The 43-part Lifeline scores 5. They have different jobs, sizes and armament. This measures connectivity alone. No damage or resource simulation is implied.
+**biggest** counts the most *other* blocks cut off from command after removal of any single non-command part. The existing 74-part Guild Ark scores 34. The 43-part Lifeline scores 5. The 61-part Clockmarket scores 3 with its continuous freight loop. They have different jobs, sizes and armament. This measures connectivity alone. No damage or resource simulation is implied.
 
 Built on the original Lanes Guild work by Rook and Claudia at [44b441c](https://github.com/STREALOK/Reassembly-Living_Galaxy/tree/44b441c99f11a61e66fb34527f6bfd90300ebce6). New drawings, designs and tools by Serenity for Rook. [AGPL v3](../../LICENSE) for code and [CC BY-SA 4.0](../../LICENSES/CC-BY-SA-4.0.txt) for words and artwork.
