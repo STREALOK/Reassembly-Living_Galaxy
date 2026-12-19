@@ -42,10 +42,10 @@ function plates(read) {
     }
     g+='</g>\n';
   }
-  function start(w,h,title,sub) {
+  function start(w,h,title,sub,ids) {
     g='<svg width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><title>'+title+'</title><defs>\n'+
     '<radialGradient id="well"><stop stop-color="#203744"/><stop offset="1" stop-color="#0b1721"/></radialGradient>';
-    for(const b of master.values())die(b);
+    for(const b of master.values())if(!ids||ids.includes(b.id))die(b);
     g+='</defs>'+rect(0,0,w,h,'#070e16')+rect(40,35,6,93,'#eab358');
     label(66,51,15,'LANES GUILD    /    89     +     FITTING ROOM','#78d6cd',true,3);
     label(63,105,46,title,'#fff2d4',true);
@@ -71,7 +71,7 @@ function plates(read) {
   }
   label(44,2760,16,'NIGHTSHIFT    /    Stylised vector proof     +     Full shrouds     +     Shield rings marked in teal     +     CC BY-SA 4.0','#a3b6c3');
   out['fleet.svg']=g+'</svg>\n';
-  start(1300,1450,'Nightshift   /   The brass orrery','A close inspection of eight optional shrouds. Inset colours and outlines are adjusted for print.');
+  start(1300,1450,'Nightshift   /   The brass orrery','A close inspection of eight optional shrouds. Inset colours and outlines are adjusted for print.',[18918,18900,18919,18912,18917,18901,18920,18904]);
   g+=rect(40,172,1220,454,'url(#well)',10);
   study(entries[0],650,394,990,386);
   label(67,596,17,'LAST FOUR     /     2 DRIVES   +   1 BRIDGE   +   1 HOLD','#7adacc',true,1.4);
